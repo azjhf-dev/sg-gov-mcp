@@ -106,16 +106,17 @@ Candidates, each with its own limit discovery first:
 - GitHub token has repo scope only, so no GitHub Actions workflows until the
   owner adds the workflow scope. Tests run locally for now.
 
-## Iteration 12 checkpoint
+## Iteration 13 checkpoint
 
-Iterations 4-11 shipped OneMap, legacy v1 additions, PUB flood alerts (with
+Iterations 4-12 shipped OneMap, legacy v1 additions, PUB flood alerts (with
 the observation-window semantics correction) and a curated
-featured-datasets registry now at 11 entries (HDB resale, MOM/SingStat
+featured-datasets registry now at 13 entries (HDB resale, MOM/SingStat
 labour, CPI, NEA rainfall, LTA vehicles, HDB RPI, MOE schools, LTA COE
-results, HDB carparks). Next: more curated datasets (URA once token rules
-allow), confirming populated flood-alerts readings during an actual alert,
-or OneMap population/themes once an owner-approved one-time credential copy
-exists (parent decision 2026-11-24: not now; ask via parent when chosen).
+results, HDB carparks, HDB median rent, MOE graduate employment survey).
+Next: more curated datasets (URA once token rules allow), confirming
+populated flood-alerts readings during an actual alert, or OneMap
+population/themes once an owner-approved one-time credential copy exists
+(parent decision 2026-11-24: not now; ask via parent when chosen).
 Do not resubmit the LTA signup (owner decision, 2026-11-20); a key arriving
 by email goes to the vault only. Push and post a short Slack report. No new
 spend, no workflow files, no quota workarounds.
