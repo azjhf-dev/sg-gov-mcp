@@ -106,15 +106,16 @@ Candidates, each with its own limit discovery first:
 - GitHub token has repo scope only, so no GitHub Actions workflows until the
   owner adds the workflow scope. Tests run locally for now.
 
-## Iteration 15 checkpoint
+## Iteration 16 checkpoint
 
-Iterations 4-14 shipped OneMap, legacy v1 additions, PUB flood alerts (with
+Iterations 4-15 shipped OneMap, legacy v1 additions, PUB flood alerts (with
 the observation-window semantics correction) and a curated
-featured-datasets registry now at 17 entries (HDB resale, MOM/SingStat
+featured-datasets registry now at 19 entries (HDB resale, MOM/SingStat
 labour, CPI, NEA rainfall, LTA vehicles, HDB RPI, MOE schools, LTA COE
 results, HDB carparks, HDB median rent, MOE graduate employment survey,
 NEA eating establishments, SingStat marriages, births/fertility, LTA public
-transport ridership).
+transport ridership, IPOS trade mark applications, NEA government markets
+hawker centres).
 Next: more curated datasets (URA once token rules allow), confirming
 populated flood-alerts readings during an actual alert, or OneMap
 population/themes once an owner-approved one-time credential copy exists
