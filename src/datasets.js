@@ -35,7 +35,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_e39eeaeadb571c0d0725ef1eec48d166', title: 'Births And Fertility Rates, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-01', notes: 'Wide table: DataSeries plus one column per year; use fields to project. 17 rows at verification.' },
   { dataset_id: 'd_75248cf2fbf340de6a746dc91ec9223c', title: 'Public Transport Utilisation - Average Public Transport Ridership', agency: 'LTA', cadence: 'annual', verified: '2026-12-01', notes: 'Columns: year, mode, ridership. 90 rows at verification. Keyless on data.gov.sg; no DataMall key needed.' },
   { dataset_id: 'd_6145acb2130bf781165258e76a584383', title: 'IPOS Trade Mark Applications', agency: 'IPOS', cadence: 'periodic', verified: '2026-12-02', notes: 'Columns: applicationNumber, filingDate, applicationType, tradeMarkType, markStatus and more. 884929 rows at verification; always filter and project fields.' },
-  { dataset_id: 'd_68a42f09f350881996d83f9cd73ab02f', title: 'List of Government Markets Hawker Centres', agency: 'NEA', cadence: 'periodic', verified: '2026-12-02', notes: 'Columns: name_of_centre, location_of_centre, type_of_centre, owner, stall counts. 107 rows at verification.' }
+  { dataset_id: 'd_68a42f09f350881996d83f9cd73ab02f', title: 'List of Government Markets Hawker Centres', agency: 'NEA', cadence: 'periodic', verified: '2026-12-02', notes: 'Columns: name_of_centre, location_of_centre, type_of_centre, owner, stall counts. 107 rows at verification.' },
+  { dataset_id: 'd_ca168b2cb763640d72c4600a68f9909e', title: 'Weekly Infectious Disease Bulletin Cases', agency: 'MOH', cadence: 'weekly', verified: '2026-12-03', notes: 'Columns: epi_week, disease, no._of_cases. 20070 rows at verification; filter by disease or epi_week.' },
+  { dataset_id: 'd_cb1d25dd5cfde21bb9fa704af0e3a962', title: 'Volume of Potable Water sold, Annual', agency: 'PUB', cadence: 'annual', verified: '2026-12-03', notes: 'Columns: year, category, sales_of_potable_water. 36 rows at verification.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,
