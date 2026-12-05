@@ -39,7 +39,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_ca168b2cb763640d72c4600a68f9909e', title: 'Weekly Infectious Disease Bulletin Cases', agency: 'MOH', cadence: 'weekly', verified: '2026-12-03', notes: 'Columns: epi_week, disease, no._of_cases. 20070 rows at verification; filter by disease or epi_week.' },
   { dataset_id: 'd_cb1d25dd5cfde21bb9fa704af0e3a962', title: 'Volume of Potable Water sold, Annual', agency: 'PUB', cadence: 'annual', verified: '2026-12-03', notes: 'Columns: year, category, sales_of_potable_water. 36 rows at verification.' },
   { dataset_id: 'd_3d227e5d9fdec73f3bcadce671c333a6', title: 'Indicators On Population, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-04', notes: 'Wide table: DataSeries plus one column per year (2026 down to earlier); use fields to project. 29 rows at verification.' },
-  { dataset_id: 'd_6c26f6181f2e5dd62bf3210fa1029074', title: 'Total Population By Broad Age Group And Sex, At End June, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-04', notes: 'Wide table: DataSeries plus one column per year; use fields to project. 12 rows at verification.' }
+  { dataset_id: 'd_6c26f6181f2e5dd62bf3210fa1029074', title: 'Total Population By Broad Age Group And Sex, At End June, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-04', notes: 'Wide table: DataSeries plus one column per year; use fields to project. 12 rows at verification.' },
+  { dataset_id: 'd_b733fb074ed97f4d322525467b0fa457', title: 'Air Quality, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-05', notes: 'Wide table: DataSeries plus one column per year; use fields to project. 3 rows at verification.' },
+  { dataset_id: 'd_96d95bfc9867daa138a451950dc7cc4e', title: 'Waste Disposed Of And Recycled, Annual', agency: 'NEA', cadence: 'annual', verified: '2026-12-05', notes: 'Columns: year, waste_disposed_of, waste_recycled. 15 rows at verification.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,
