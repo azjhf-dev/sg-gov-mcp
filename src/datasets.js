@@ -41,7 +41,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_3d227e5d9fdec73f3bcadce671c333a6', title: 'Indicators On Population, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-04', notes: 'Wide table: DataSeries plus one column per year (2026 down to earlier); use fields to project. 29 rows at verification.' },
   { dataset_id: 'd_6c26f6181f2e5dd62bf3210fa1029074', title: 'Total Population By Broad Age Group And Sex, At End June, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-04', notes: 'Wide table: DataSeries plus one column per year; use fields to project. 12 rows at verification.' },
   { dataset_id: 'd_b733fb074ed97f4d322525467b0fa457', title: 'Air Quality, Annual', agency: 'SingStat', cadence: 'annual', verified: '2026-12-05', notes: 'Wide table: DataSeries plus one column per year; use fields to project. 3 rows at verification.' },
-  { dataset_id: 'd_96d95bfc9867daa138a451950dc7cc4e', title: 'Waste Disposed Of And Recycled, Annual', agency: 'NEA', cadence: 'annual', verified: '2026-12-05', notes: 'Columns: year, waste_disposed_of, waste_recycled. 15 rows at verification.' }
+  { dataset_id: 'd_96d95bfc9867daa138a451950dc7cc4e', title: 'Waste Disposed Of And Recycled, Annual', agency: 'NEA', cadence: 'annual', verified: '2026-12-05', notes: 'Columns: year, waste_disposed_of, waste_recycled. 15 rows at verification.' },
+  { dataset_id: 'd_8763ae810003718ad638e719ec9118df', title: 'Dengue Outbreak Statistics', agency: 'NEA', cadence: 'annual', verified: '2026-12-06', notes: 'Columns: year, dengueincidencerate. 9 rows at verification.' },
+  { dataset_id: 'd_618a1224b896b436ce650be1f77c804e', title: 'Visitorship to National Museums and Heritage Institutions', agency: 'MCCY', cadence: 'annual', verified: '2026-12-06', notes: 'Columns: year, museum, visitorship. 77 rows at verification. First MCCY dataset.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,
