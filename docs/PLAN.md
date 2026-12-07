@@ -123,3 +123,14 @@ population/themes once an owner-approved one-time credential copy exists
 Do not resubmit the LTA signup (owner decision, 2026-11-20); a key arriving
 by email goes to the vault only. Push and post a short Slack report. No new
 spend, no workflow files, no quota workarounds.
+
+## Iteration 21 checkpoint
+
+Iteration 20 added NEA annual nitrogen dioxide means and the SingStat
+quarterly visits-to-places-of-interest table; the registry is at 29 entries.
+Live suite passed 18/18 in a single run.
+Next: NParks tabular candidates (Heritage Trees, Park Connector Loop - check
+datastore queryability first; geospatial sets may not be), SingStat monthly/
+annual visits tables, NEA PM2.5 or ozone, or the remaining SingStat/MOH/PUB/
+MCCY tables. One live verification per new ID, 4s apart, inside the 3/10s
+cap. Run test:live exactly once.

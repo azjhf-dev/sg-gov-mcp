@@ -20,7 +20,7 @@ The server is a prototype, not a hosted or production-hardened service.
 - Cache bounded at 256 entries. Concurrent identical fetches share one request.
 - Auth tokens come from environment variables, never files, logs or commits.
 - No boundary probing, quota bypasses, proxy rotation or automatic page crawling.
-- 62 offline tests and 18 live MCP smoke checks (17/18 on 2026-12-06, SingStat gateway stall; see ITERATION-19.md).
+- 62 offline tests and 18 live MCP smoke checks (18/18 on 2026-12-07; see ITERATION-20.md).
 
 ## Run and test
 
@@ -155,4 +155,4 @@ Evidence and next stages: [RATE-LIMITS.md](docs/RATE-LIMITS.md),
 [ITERATION-2.md](docs/ITERATION-2.md), [ITERATION-3.md](docs/ITERATION-3.md),
 [ITERATION-4.md](docs/ITERATION-4.md), [ITERATION-5.md](docs/ITERATION-5.md),
 [ITERATION-9.md](docs/ITERATION-9.md), [ITERATION-10.md](docs/ITERATION-10.md),
-[ITERATION-13.md](docs/ITERATION-13.md), [ITERATION-14.md](docs/ITERATION-14.md), [ITERATION-15.md](docs/ITERATION-15.md), [ITERATION-16.md](docs/ITERATION-16.md), [ITERATION-17.md](docs/ITERATION-17.md), [ITERATION-18.md](docs/ITERATION-18.md), [ITERATION-19.md](docs/ITERATION-19.md), [PLAN.md](docs/PLAN.md).
+[ITERATION-13.md](docs/ITERATION-13.md), [ITERATION-14.md](docs/ITERATION-14.md), [ITERATION-15.md](docs/ITERATION-15.md), [ITERATION-16.md](docs/ITERATION-16.md), [ITERATION-17.md](docs/ITERATION-17.md), [ITERATION-18.md](docs/ITERATION-18.md), [ITERATION-19.md](docs/ITERATION-19.md), [ITERATION-20.md](docs/ITERATION-20.md), [PLAN.md](docs/PLAN.md).
