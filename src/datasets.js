@@ -45,7 +45,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_8763ae810003718ad638e719ec9118df', title: 'Dengue Outbreak Statistics', agency: 'NEA', cadence: 'annual', verified: '2026-12-06', notes: 'Columns: year, dengueincidencerate. 9 rows at verification.' },
   { dataset_id: 'd_618a1224b896b436ce650be1f77c804e', title: 'Visitorship to National Museums and Heritage Institutions', agency: 'MCCY', cadence: 'annual', verified: '2026-12-06', notes: 'Columns: year, museum, visitorship. 77 rows at verification. First MCCY dataset.' },
   { dataset_id: 'd_88dcbdd26f7adbb5a469491378abfedc', title: 'Air Pollutant - Nitrogen Dioxide', agency: 'NEA', cadence: 'annual', verified: '2026-12-07', notes: 'Columns: year, nitrogen_dioxide_mean. 52 rows at verification.' },
-  { dataset_id: 'd_37734c512776b3cf6eb15a21d089db63', title: 'Visits To Selected Places Of Interest, Quarterly', agency: 'SINGSTAT', cadence: 'quarterly', verified: '2026-12-07', notes: 'Wide table: DataSeries plus one column per quarter (e.g. 20101Q).' }
+  { dataset_id: 'd_37734c512776b3cf6eb15a21d089db63', title: 'Visits To Selected Places Of Interest, Quarterly', agency: 'SINGSTAT', cadence: 'quarterly', verified: '2026-12-07', notes: 'Wide table: DataSeries plus one column per quarter (e.g. 20101Q).' },
+  { dataset_id: 'd_397fe8de643aea9927bdee32e49307ff', title: 'Air Pollutant - Particulate Matter PM2.5', agency: 'NEA', cadence: 'annual', verified: '2026-12-08', notes: 'Columns: year, pm25_mean. 24 rows at verification.' },
+  { dataset_id: 'd_bea68c4536f907aa1915d237564bce37', title: 'Visits To Selected Places Of Interest, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-08', notes: 'Wide table: DataSeries plus one column per year. 34 rows at verification.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,

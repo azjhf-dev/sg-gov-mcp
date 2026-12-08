@@ -134,3 +134,14 @@ datastore queryability first; geospatial sets may not be), SingStat monthly/
 annual visits tables, NEA PM2.5 or ozone, or the remaining SingStat/MOH/PUB/
 MCCY tables. One live verification per new ID, 4s apart, inside the 3/10s
 cap. Run test:live exactly once.
+
+## Iteration 22 checkpoint
+
+Iteration 21 added NEA annual PM2.5 means and the SingStat annual
+visits-to-places-of-interest table; the registry is at 31 entries. Live
+suite passed 18/18 in a single run.
+Next: NParks candidates (Heritage Trees, Park Connector Loop - check
+datastore queryability first; geospatial sets may not be), SingStat monthly
+visits, NEA ozone (d_12e90ff1178704ebd56dc2fff04eef56), or remaining
+SingStat/MOH/PUB/MCCY tables. One live verification per new ID, 4s apart,
+inside the 3/10s cap. Run test:live exactly once.
