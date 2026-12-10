@@ -49,7 +49,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_397fe8de643aea9927bdee32e49307ff', title: 'Air Pollutant - Particulate Matter PM2.5', agency: 'NEA', cadence: 'annual', verified: '2026-12-08', notes: 'Columns: year, pm25_mean. 24 rows at verification.' },
   { dataset_id: 'd_bea68c4536f907aa1915d237564bce37', title: 'Visits To Selected Places Of Interest, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-08', notes: 'Wide table: DataSeries plus one column per year. 34 rows at verification.' },
   { dataset_id: 'd_12e90ff1178704ebd56dc2fff04eef56', title: 'Air Pollutant - Ozone (Maximum 8-hour Mean)', agency: 'NEA', cadence: 'annual', verified: '2026-12-09', notes: 'Columns: year, ozone_maximum_8hour_mean. 26 rows at verification.' },
-  { dataset_id: 'd_a1f42d77cc195898b7d4ea7359106189', title: 'Visits To Selected Places Of Interest, Monthly', agency: 'SINGSTAT', cadence: 'monthly', verified: '2026-12-09', notes: 'Wide table: DataSeries plus one column per month (e.g. 1990Nov). 17 rows at verification.' }
+  { dataset_id: 'd_a1f42d77cc195898b7d4ea7359106189', title: 'Visits To Selected Places Of Interest, Monthly', agency: 'SINGSTAT', cadence: 'monthly', verified: '2026-12-09', notes: 'Wide table: DataSeries plus one column per month (e.g. 1990Nov). 17 rows at verification.' },
+  { dataset_id: 'd_fdf8b7d640136ddd3bf461abf33d9b40', title: 'Air Pollutant - Carbon Monoxide (Maximum 8-Hour Mean)', agency: 'NEA', cadence: 'annual', verified: '2026-12-10', notes: 'Columns: year, co_max_8hour_mean. 26 rows at verification.' },
+  { dataset_id: 'd_8f5fa022cbda68494fa70e788600505b', title: 'Air Pollution Levels, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-10', notes: 'Wide table: DataSeries plus one column per year. 10 rows at verification.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,

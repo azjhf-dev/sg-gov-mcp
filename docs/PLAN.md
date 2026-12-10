@@ -155,3 +155,13 @@ Next: NParks candidates (Heritage Trees, Park Connector Loop - check
 datastore queryability first; geospatial sets may not be), NEA carbon
 monoxide, or remaining SingStat/MOH/PUB/MCCY tables. One live verification
 per new ID, 4s apart, inside the 3/10s cap. Run test:live exactly once.
+
+## Iteration 24 checkpoint
+
+Iteration 23 added NEA annual carbon monoxide (max 8-hour mean) and the
+SingStat annual air-pollution-levels table; the registry is at 35 entries.
+NParks Heritage Trees proved NOT datastore-queryable (geospatial), so
+NParks geospatial sets are excluded; only tabular sets qualify.
+Next: remaining SingStat/MOH/PUB/MCCY tables or another agency's tabular
+set. One live verification per new ID, 4s apart, inside the 3/10s cap.
+Run test:live exactly once.
