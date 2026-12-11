@@ -51,7 +51,9 @@ const FEATURED_DATASETS = [
   { dataset_id: 'd_12e90ff1178704ebd56dc2fff04eef56', title: 'Air Pollutant - Ozone (Maximum 8-hour Mean)', agency: 'NEA', cadence: 'annual', verified: '2026-12-09', notes: 'Columns: year, ozone_maximum_8hour_mean. 26 rows at verification.' },
   { dataset_id: 'd_a1f42d77cc195898b7d4ea7359106189', title: 'Visits To Selected Places Of Interest, Monthly', agency: 'SINGSTAT', cadence: 'monthly', verified: '2026-12-09', notes: 'Wide table: DataSeries plus one column per month (e.g. 1990Nov). 17 rows at verification.' },
   { dataset_id: 'd_fdf8b7d640136ddd3bf461abf33d9b40', title: 'Air Pollutant - Carbon Monoxide (Maximum 8-Hour Mean)', agency: 'NEA', cadence: 'annual', verified: '2026-12-10', notes: 'Columns: year, co_max_8hour_mean. 26 rows at verification.' },
-  { dataset_id: 'd_8f5fa022cbda68494fa70e788600505b', title: 'Air Pollution Levels, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-10', notes: 'Wide table: DataSeries plus one column per year. 10 rows at verification.' }
+  { dataset_id: 'd_8f5fa022cbda68494fa70e788600505b', title: 'Air Pollution Levels, Annual', agency: 'SINGSTAT', cadence: 'annual', verified: '2026-12-10', notes: 'Wide table: DataSeries plus one column per year. 10 rows at verification.' },
+  { dataset_id: 'd_1f6d061bf20168bee045aa70e48b3136', title: 'Museum Roundtable Visitorship', agency: 'MCCY', cadence: 'annual', verified: '2026-12-11', notes: 'Columns: year, visitorship. 7 rows at verification.' },
+  { dataset_id: 'd_a5267c58f60b20f8e04576261abfac93', title: 'Hospital Admissions And Public Sector Outpatient Attendances, Annual', agency: 'MOH', cadence: 'annual', verified: '2026-12-11', notes: 'Columns: year, level_1, value. 320 rows at verification.' }
 ];
 const DATASET_SOURCE = {
   host:'data.gov.sg', quotaGroup:'data.gov.sg:datastore', bucket:{capacity:3,windowMs:10000}, ttlMs:300000,

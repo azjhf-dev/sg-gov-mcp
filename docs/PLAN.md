@@ -165,3 +165,13 @@ NParks geospatial sets are excluded; only tabular sets qualify.
 Next: remaining SingStat/MOH/PUB/MCCY tables or another agency's tabular
 set. One live verification per new ID, 4s apart, inside the 3/10s cap.
 Run test:live exactly once.
+
+## Iteration 25 checkpoint
+
+Iteration 24 added MCCY museum roundtable visitorship and MOH annual
+hospital admissions/outpatient attendances; the registry is at 37 entries.
+Live suite passed 18/18 in a single run.
+Next: MOH Hospital Admissions By Sector (d_a22337386e9598a83026564c73d2881d),
+MCCY Number of Museums in Roundtable (d_24fa9e24034a569315a9aa8b68a82c97),
+or remaining SingStat/PUB tables. One live verification per new ID, 4s
+apart, inside the 3/10s cap. Run test:live exactly once.
