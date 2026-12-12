@@ -175,3 +175,12 @@ Next: MOH Hospital Admissions By Sector (d_a22337386e9598a83026564c73d2881d),
 MCCY Number of Museums in Roundtable (d_24fa9e24034a569315a9aa8b68a82c97),
 or remaining SingStat/PUB tables. One live verification per new ID, 4s
 apart, inside the 3/10s cap. Run test:live exactly once.
+
+## Iteration 26 checkpoint
+
+Iteration 25 added MOH hospital admissions by sector and the MCCY count of
+museums in the roundtable; the registry is at 39 entries. Live suite passed
+18/18 in a single run.
+Next: remaining SingStat/PUB tables or another agency's tabular set. One
+live verification per new ID, 4s apart, inside the 3/10s cap. Run
+test:live exactly once.
